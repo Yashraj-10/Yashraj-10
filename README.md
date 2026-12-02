@@ -31,9 +31,13 @@ You can click the Preview link to take a look at your changes.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-JSON   7 mins                █████████████████████████   100.00 %
+Other        35 mins               ███████████████▒░░░░░░░░░   61.08 %
+JSON         9 mins                ████▒░░░░░░░░░░░░░░░░░░░░   17.24 %
+Terraform    6 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.63 %
+YAML         4 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   07.14 %
+Docker       1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.03 %
 ```
 
 <!--END_SECTION:waka-->
