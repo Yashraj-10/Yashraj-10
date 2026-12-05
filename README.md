@@ -31,13 +31,13 @@ You can click the Preview link to take a look at your changes.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 26 November 2026 - To: 03 December 2026
+From: 27 November 2026 - To: 04 December 2026
 
-Go                1 hr 37 mins          ██████████▓░░░░░░░░░░░░░░   43.28 %
-Other             49 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.90 %
-YAML              41 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.45 %
-JSON              12 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.33 %
-Markdown          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.08 %
+Go                2 hrs 12 mins         ████████████░░░░░░░░░░░░░   48.09 %
+YAML              56 mins               █████░░░░░░░░░░░░░░░░░░░░   20.41 %
+Other             49 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.02 %
+JSON              12 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 %
+Markdown          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.53 %
 ```
 
 <!--END_SECTION:waka-->
