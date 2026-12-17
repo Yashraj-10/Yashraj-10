@@ -31,13 +31,13 @@ You can click the Preview link to take a look at your changes.
 <!--START_SECTION:waka-->
 
 ```txt
-From: 08 December 2026 - To: 15 December 2026
+From: 09 December 2026 - To: 16 December 2026
 
-Go                4 hrs 37 mins         ██████████▓░░░░░░░░░░░░░░   42.74 %
-Other             3 hrs 34 mins         ████████▒░░░░░░░░░░░░░░░░   33.16 %
-YAML              50 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 %
-Makefile          33 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.11 %
-Rego              32 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.05 %
+Go                5 hrs 35 mins         █████████████░░░░░░░░░░░░   52.14 %
+Other             2 hrs 33 mins         ██████░░░░░░░░░░░░░░░░░░░   23.89 %
+YAML              46 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.26 %
+Makefile          33 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.15 %
+Rego              32 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
 ```
 
 <!--END_SECTION:waka-->
